@@ -1,0 +1,51 @@
+{
+  "appName": "Study Buddy",
+  "tagline": "Personal Study Planner & Focus Companion",
+  "landing": {
+    "eyebrow": "100% Custom Subjects · School, College & Exam Prep",
+    "heroTitle": "Your cheerful study buddy for custom subjects, timers, and joyful progress.",
+    "heroSubtitle": "Add your own subjects with custom colors and icons, organize your weekly timetable, track pending notes, set syllabus countdown alarms, grow Focus Garden plants, and earn mini-game breaks.",
+    "getStarted": "Create Account",
+    "goDashboard": "Open Dashboard",
+    "curriculumTitle": "Supported Study Tracks",
+    "pillar1Title": "100% Your Own Subjects",
+    "pillar1Body": "No forced templates. Create your exact courses, skills, or exam topics and use them everywhere across timetables, notes, and timers.",
+    "pillar2Title": "Smart Plan & Syllabus Alarms",
+    "pillar2Body": "Set per-chapter countdown limits with gentle audio alarms, reschedule missed tasks, and celebrate every win with confetti and XP.",
+    "pillar3Title": "Focus Garden & Break Games",
+    "pillar3Body": "Grow animated plants in focus sessions, track your streak flame, and unlock quick mini-games after finishing tasks."
+  },
+  "nav": {
+    "dashboard": "Home",
+    "subjects": "My Subjects",
+    "timetable": "Timetable",
+    "notes": "Notes",
+    "studyPlan": "Study Plan",
+    "rewards": "Games",
+    "profile": "Profile",
+    "logout": "Sign Out"
+  },
+  "auth": {
+    "loginTitle": "Sign in to Study Buddy",
+    "loginSubtitle": "Open your personal study planner and focus companion.",
+    "asideQuote": "Small focused wins every day build unstoppable momentum toward your goals.",
+    "registerTitle": "Create your student account",
+    "registerSubtitle": "Customize Study Buddy for your own subjects and goals",
+    "name": "Full Name",
+    "email": "Email Address",
+    "password": "Password",
+    "educationLevel": "Education Level / Track",
+    "courseGoal": "Course / Stream / Goal (optional)",
+    "language": "Preferred Language",
+    "signIn": "Sign In",
+    "signUp": "Create Account",
+    "noAccount": "New to Study Buddy?",
+    "haveAccount": "Already have an account?",
+    "demoTitle": "Sample Demo Accounts",
+    "demoStudentCollege": "College Student (Ananya · B.Sc CS)",
+    "demoStudentExam": "Exam Aspirant (Arjun · GATE Prep)"
+  },
+  "common": {
+    "loading": "Loading..."
+  }
+}
